@@ -494,7 +494,8 @@ if logo_b64:
 else:
     st.markdown(f"""
     <div class="kix-header" style="justify-content:center;">
-        <h1> Assistant Éducatif KIX-BOT </h1>
+        <h1> Assistant Éducatif KIX-
+                BOT </h1>
     </div>
     """, unsafe_allow_html=True)
 
